@@ -7,32 +7,14 @@
     android:background="@color/onboarding_bg"
     tools:context=".fragments.HabitsFragment">
 
-    <!-- Background Decoration with Gradient overlay hint -->
-    <View
+    <androidx.core.widget.NestedScrollView
+        android:id="@+id/scrollViewHabits"
         android:layout_width="match_parent"
-        android:layout_height="350dp"
-        android:background="@drawable/onboarding_bg_gradient"
-        app:layout_constraintTop_toTopOf="parent" />
-
-
-
-    <!-- Overlapping Content Card with massive corner radius -->
-    <com.google.android.material.card.MaterialCardView
-        android:id="@+id/cardContainer"
-        android:layout_width="match_parent"
-        android:layout_height="0dp"
-        android:layout_marginTop="80dp"
-        app:cardBackgroundColor="#FDF6ED"
-        app:cardCornerRadius="48dp"
-        app:cardElevation="0dp"
-        app:strokeWidth="0dp"
+        android:layout_height="match_parent"
+        android:fillViewport="true"
+        android:background="@color/onboarding_bg"
         app:layout_constraintBottom_toBottomOf="parent"
         app:layout_constraintTop_toTopOf="parent">
-
-        <androidx.core.widget.NestedScrollView
-            android:layout_width="match_parent"
-            android:layout_height="match_parent"
-            android:fillViewport="true">
 
             <androidx.constraintlayout.widget.ConstraintLayout
                 android:layout_width="match_parent"
@@ -99,38 +81,34 @@
                     app:layout_constraintStart_toStartOf="parent"
                     app:layout_constraintTop_toBottomOf="@id/headerLayout" />
 
-                <HorizontalScrollView
-                    android:id="@+id/summaryScroll"
+                <LinearLayout
+                    android:id="@+id/summaryLayout"
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
                     android:layout_marginTop="12dp"
-                    android:clipToPadding="false"
+                    android:orientation="horizontal"
                     android:paddingHorizontal="24dp"
-                    android:scrollbars="none"
                     app:layout_constraintTop_toBottomOf="@id/labelSummary">
 
-                    <LinearLayout
-                        android:layout_width="wrap_content"
+                    <!-- Water Intake Card -->
+                    <include
+                        android:id="@+id/cardWater"
+                        layout="@layout/item_summary_mini"
+                        android:layout_width="0dp"
                         android:layout_height="wrap_content"
-                        android:orientation="horizontal">
+                        android:layout_weight="1"
+                        android:layout_marginEnd="8dp" />
 
-                        <!-- Water Intake Card -->
-                        <include
-                            android:id="@+id/cardWater"
-                            layout="@layout/item_summary_mini" />
+                    <!-- Mood Card -->
+                    <include
+                        android:id="@+id/cardMood"
+                        layout="@layout/item_summary_mini"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:layout_marginStart="8dp" />
 
-                        <!-- Steps Card -->
-                        <include
-                            android:id="@+id/cardSteps"
-                            layout="@layout/item_summary_mini" />
-
-                        <!-- Mood Card -->
-                        <include
-                            android:id="@+id/cardMood"
-                            layout="@layout/item_summary_mini" />
-
-                    </LinearLayout>
-                </HorizontalScrollView>
+                </LinearLayout>
 
                 <!-- Filter Chips -->
                 <LinearLayout
@@ -140,8 +118,7 @@
                     android:layout_marginTop="24dp"
                     android:paddingHorizontal="24dp"
                     android:gravity="center_vertical"
-                    android:orientation="horizontal"
-                    app:layout_constraintTop_toBottomOf="@id/summaryScroll">
+                    app:layout_constraintTop_toBottomOf="@id/summaryLayout">
 
                     <com.google.android.material.chip.Chip
                         android:id="@+id/chipFilter"
@@ -223,8 +200,6 @@
             </androidx.constraintlayout.widget.ConstraintLayout>
 
         </androidx.core.widget.NestedScrollView>
-
-    </com.google.android.material.card.MaterialCardView>
 
     <!-- Creative Floating Action Button -->
     <com.google.android.material.card.MaterialCardView

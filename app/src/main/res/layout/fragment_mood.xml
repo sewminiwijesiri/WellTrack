@@ -7,39 +7,14 @@
     android:background="@color/onboarding_bg"
     tools:context=".fragments.MoodFragment">
 
-    <!-- Background Decoration -->
-    <View
+    <androidx.core.widget.NestedScrollView
+        android:id="@+id/scrollViewMood"
         android:layout_width="match_parent"
-        android:layout_height="350dp"
-        android:background="@drawable/onboarding_bg_gradient"
-        app:layout_constraintTop_toTopOf="parent" />
-
-    <ImageView
-        android:id="@+id/backgroundDecoration"
-        android:layout_width="match_parent"
-        android:layout_height="280dp"
-        android:scaleType="centerCrop"
-        android:src="@drawable/onboarding2"
-        android:alpha="0.8"
-        app:layout_constraintTop_toTopOf="parent" />
-
-    <!-- Overlapping Content Card -->
-    <com.google.android.material.card.MaterialCardView
-        android:id="@+id/cardContainer"
-        android:layout_width="match_parent"
-        android:layout_height="0dp"
-        android:layout_marginTop="-60dp"
-        app:cardBackgroundColor="#FDF6ED"
-        app:cardCornerRadius="48dp"
-        app:cardElevation="0dp"
-        app:strokeWidth="0dp"
+        android:layout_height="match_parent"
+        android:fillViewport="true"
+        android:background="@color/onboarding_bg"
         app:layout_constraintBottom_toBottomOf="parent"
-        app:layout_constraintTop_toBottomOf="@+id/backgroundDecoration">
-
-        <androidx.core.widget.NestedScrollView
-            android:layout_width="match_parent"
-            android:layout_height="match_parent"
-            android:fillViewport="true">
+        app:layout_constraintTop_toTopOf="parent">
 
             <androidx.constraintlayout.widget.ConstraintLayout
                 android:layout_width="match_parent"
@@ -132,9 +107,9 @@
                             android:layout_marginTop="32dp"
                             android:max="100"
                             android:progress="65"
-                            app:indicatorColor="@color/primary"
+                            app:indicatorColor="@color/habit_water"
                             app:indicatorSize="140dp"
-                            app:trackColor="#FDF6ED"
+                            app:trackColor="#E3F2FD"
                             app:trackThickness="16dp"
                             app:layout_constraintEnd_toEndOf="parent"
                             app:layout_constraintStart_toStartOf="parent"
@@ -197,6 +172,8 @@
                                 android:layout_weight="1"
                                 android:layout_marginEnd="8dp"
                                 android:text="Remove"
+                                android:textColor="@color/habit_water"
+                                app:iconTint="@color/habit_water"
                                 app:cornerRadius="20dp"
                                 app:icon="@drawable/ic_remove" />
 
@@ -207,8 +184,9 @@
                                 android:layout_weight="1"
                                 android:layout_marginStart="8dp"
                                 android:text="Add Glass"
+                                app:backgroundTint="@color/habit_water"
                                 app:cornerRadius="20dp"
-                                app:icon="@drawable/ic_add" />
+                                app:icon="@drawable/ic_water" />
 
                         </LinearLayout>
 
@@ -286,8 +264,6 @@
             </androidx.constraintlayout.widget.ConstraintLayout>
 
         </androidx.core.widget.NestedScrollView>
-
-    </com.google.android.material.card.MaterialCardView>
 
     <!-- Enhanced FAB -->
     <com.google.android.material.card.MaterialCardView

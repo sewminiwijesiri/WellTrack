@@ -7,32 +7,14 @@
     android:background="@color/onboarding_bg"
     tools:context=".fragments.ProgressFragment">
 
-    <!-- Background Decoration with Gradient -->
-    <View
+    <androidx.core.widget.NestedScrollView
+        android:id="@+id/scrollViewProgress"
         android:layout_width="match_parent"
-        android:layout_height="350dp"
-        android:background="@drawable/onboarding_bg_gradient"
-        app:layout_constraintTop_toTopOf="parent" />
-
-
-
-    <!-- Overlapping Content Card -->
-    <com.google.android.material.card.MaterialCardView
-        android:id="@+id/cardContainer"
-        android:layout_width="match_parent"
-        android:layout_height="0dp"
-        android:layout_marginTop="80dp"
-        app:cardBackgroundColor="#FDF6ED"
-        app:cardCornerRadius="48dp"
-        app:cardElevation="0dp"
-        app:strokeWidth="0dp"
+        android:layout_height="match_parent"
+        android:fillViewport="true"
+        android:background="@color/onboarding_bg"
         app:layout_constraintBottom_toBottomOf="parent"
         app:layout_constraintTop_toTopOf="parent">
-
-        <androidx.core.widget.NestedScrollView
-            android:layout_width="match_parent"
-            android:layout_height="match_parent"
-            android:fillViewport="true">
 
             <androidx.constraintlayout.widget.ConstraintLayout
                 android:layout_width="match_parent"
@@ -316,7 +298,5 @@
             </androidx.constraintlayout.widget.ConstraintLayout>
 
         </androidx.core.widget.NestedScrollView>
-
-    </com.google.android.material.card.MaterialCardView>
 
 </androidx.constraintlayout.widget.ConstraintLayout>

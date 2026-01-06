@@ -263,12 +263,9 @@ class HabitsFragment : Fragment() {
         val hydrationData = dataManager.getHydrationData()
         binding.cardWater.textLabel.text = "Water"
         binding.cardWater.textValue.text = "${hydrationData.glassesDrunk}/${hydrationData.targetGlasses}"
-        binding.cardWater.iconSummary.setImageResource(R.drawable.ic_progress) // Using ic_progress as a generic icon or could use a water icon if available
-        
-        // Update Steps Card (Placeholder for now)
-        binding.cardSteps.textLabel.text = "Steps"
-        binding.cardSteps.textValue.text = "4,250"
-        binding.cardSteps.iconSummary.setImageResource(R.drawable.ic_progress)
+        binding.cardWater.iconSummary.setImageResource(R.drawable.ic_water)
+        binding.cardWater.iconSummary.imageTintList = android.content.res.ColorStateList.valueOf(android.graphics.Color.parseColor("#2196F3"))
+        binding.cardWater.iconBg.backgroundTintList = android.content.res.ColorStateList.valueOf(android.graphics.Color.parseColor("#E3F2FD"))
         
         // Update Mood Card
         val moodEntries = dataManager.getMoodEntries()
