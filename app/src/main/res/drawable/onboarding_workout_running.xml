@@ -1,0 +1,67 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="300dp"
+    android:height="400dp"
+    android:viewportWidth="300"
+    android:viewportHeight="400">
+
+    <!-- Background Layer (Matching onboarding_bg) -->
+    <path
+        android:pathData="M0,0h300v400h-300z"
+        android:fillColor="#F3F3F7"/>
+
+    <!-- Abstract Organic Blob Background -->
+    <path
+        android:pathData="M150,250c-40,0 -80,-20 -100,-50c20,-30 60,-50 100,-50s80,20 100,50c-20,30 -60,50 -100,50"
+        android:fillAlpha="0.15">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:centerX="150"
+                android:centerY="200"
+                android:gradientRadius="150"
+                android:type="radial">
+                <item android:color="#FF6AC1" android:offset="0" />
+                <item android:color="#8E24AA" android:offset="1" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Head -->
+    <path
+        android:pathData="M180,120m-15,0a15,15 0,1 1,30 0a15,15 0,1 1,-30 0"
+        android:fillColor="#E1BEE7"/>
+
+    <!-- Runner Body (Gradient) -->
+    <path
+        android:pathData="M180,135c-15,0 -20,10 -20,20s5,30 15,40s30,10 40,30s5,50 -10,70l-30,40l-20,-10l30,-35c10,-15 15,-30 10,-45s-20,-25 -40,-25s-40,10 -50,30l-30,50l-20,-10l30,-55c15,-30 40,-45 70,-45c15,0 30,5 45,15"
+        android:strokeWidth="1"
+        android:strokeColor="#FFFFFF">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:startX="100"
+                android:startY="150"
+                android:endX="220"
+                android:endY="350"
+                android:type="linear">
+                <item android:color="#7B1FA2" android:offset="0" />
+                <item android:color="#D81B60" android:offset="0.5" />
+                <item android:color="#FF4081" android:offset="1" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Dynamic Motion Lines -->
+    <path
+        android:pathData="M60,180h40"
+        android:strokeWidth="4"
+        android:strokeColor="#D81B60"
+        android:strokeLineCap="round"
+        android:fillAlpha="0.4"/>
+    <path
+        android:pathData="M50,210h30"
+        android:strokeWidth="4"
+        android:strokeColor="#7B1FA2"
+        android:strokeLineCap="round"
+        android:fillAlpha="0.4"/>
+
+</vector>

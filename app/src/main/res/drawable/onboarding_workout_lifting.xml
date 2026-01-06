@@ -1,0 +1,52 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="300dp"
+    android:height="400dp"
+    android:viewportWidth="300"
+    android:viewportHeight="400">
+
+    <!-- Background Layer (Matching onboarding_bg) -->
+    <path
+        android:pathData="M0,0h300v400h-300z"
+        android:fillColor="#EEDDCB"/>
+
+    <!-- Decorative Cloud/Blob -->
+    <path
+        android:pathData="M260,100c0,16.57 -13.43,30 -30,30s-30,-13.43 -30,-30s13.43,-30 30,-30s30,13.43 30,30"
+        android:fillColor="#E1BEE7"
+        android:fillAlpha="0.2"/>
+
+    <!-- Figure Lifting (Gradient) -->
+    <!-- Head -->
+    <path
+        android:pathData="M150,110m-15,0a15,15 0,1 1,30 0a15,15 0,1 1,-30 0"
+        android:fillColor="#E1BEE7"/>
+
+    <!-- Body and Arms -->
+    <path
+        android:pathData="M150,125c-20,0 -30,10 -30,25s10,40 30,50s30,10 30,25s-10,40 -30,50l-40,20l-10,-20l40,-20c15,-8 20,-20 20,-30s-10,-35 -30,-45s-30,-25 -30,-40s10,-35 40,-35h20"
+        android:strokeWidth="1"
+        android:strokeColor="#FFFFFF">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:startX="100"
+                android:startY="120"
+                android:endX="200"
+                android:endY="300"
+                android:type="linear">
+                <item android:color="#7B1FA2" android:offset="0" />
+                <item android:color="#D81B60" android:offset="0.5" />
+                <item android:color="#FF4081" android:offset="1" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Kettlebell/Weight (Glassmorphism look) -->
+    <path
+        android:pathData="M210,240m-30,0a30,30 0,1 1,60 0a30,30 0,1 1,-60 0"
+        android:fillColor="#4A148C"/>
+    <path
+        android:pathData="M190,210c0,-10 10,-20 20,-20s20,10 20,20h-5c0,-8 -8,-15 -15,-15s-15,7 -15,15z"
+        android:fillColor="#4A148C"/>
+
+</vector>

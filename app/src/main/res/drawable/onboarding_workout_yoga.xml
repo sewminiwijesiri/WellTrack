@@ -1,0 +1,71 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="300dp"
+    android:height="400dp"
+    android:viewportWidth="300"
+    android:viewportHeight="400">
+
+    <!-- Background Layer (Matching onboarding_bg) -->
+    <path
+        android:pathData="M0,0h300v400h-300z"
+        android:fillColor="#EEDDCB"/>
+
+    <!-- Abstract Organic Blob Background -->
+    <path
+        android:pathData="M250,200c0,55.23 -44.77,100 -100,100s-100,-44.77 -100,-100s44.77,-100 100,-100s100,44.77 100,100"
+        android:fillAlpha="0.1">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:centerX="150"
+                android:centerY="200"
+                android:gradientRadius="100"
+                android:type="radial">
+                <item android:color="#FF6AC1" android:offset="0" />
+                <item android:color="#8E24AA" android:offset="1" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Character Body - Main Stroke/Shape -->
+    <!-- Head -->
+    <path
+        android:pathData="M185,150m-15,0a15,15 0,1 1,30 0a15,15 0,1 1,-30 0"
+        android:fillColor="#E1BEE7"/>
+
+    <!-- Torso and Leg (Gradient) -->
+    <path
+        android:pathData="M185,165c-20,0 -40,10 -50,30c-10,20 -15,50 -5,80c10,30 40,60 80,75c20,7 45,5 60,-10l-20,-15c-10,10 -30,10 -50,0c-20,-10 -40,-30 -45,-55s5,-40 20,-55c15,-15 35,-20 50,-15s30,15 35,30"
+        android:strokeWidth="1"
+        android:strokeColor="#FFFFFF">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:startX="130"
+                android:startY="165"
+                android:endX="250"
+                android:endY="350"
+                android:type="linear">
+                <item android:color="#7B1FA2" android:offset="0" />
+                <item android:color="#D81B60" android:offset="0.5" />
+                <item android:color="#FF4081" android:offset="1" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Bent Leg -->
+    <path
+        android:pathData="M130,275c-10,0 -30,-10 -40,-40c-10,-30 0,-60 20,-80c10,-10 25,-15 40,-10l5,-15c-20,-5 -40,0 -55,15c-25,25 -35,65 -25,100s35,50 60,50z"
+        android:fillColor="#4A148C"/>
+
+    <!-- Arm reaching back -->
+    <path
+        android:pathData="M185,165c10,0 20,-5 25,-15c5,-10 10,-30 0,-50c-10,-20 -30,-30 -50,-25c-20,5 -35,20 -40,40l15,3c3,-15 15,-25 30,-28s25,5 30,15c5,10 0,30 -5,35s-15,10 -20,5"
+        android:fillColor="#E1BEE7"/>
+
+    <!-- Shadow/Highlights for 3D effect -->
+    <path
+        android:pathData="M185,180c5,5 10,15 10,25s-5,25 -15,35"
+        android:strokeWidth="4"
+        android:strokeColor="#30FFFFFF"
+        android:strokeLineCap="round"/>
+
+</vector>
